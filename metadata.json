@@ -1,0 +1,8 @@
+{
+  "name": "SI Tabungan Majelis Taklim",
+  "description": "Sistem Informasi Tabungan Majelis Taklim Darul Ilmi untuk mengelola anggota, transaksi, dan pelaporan tabungan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
